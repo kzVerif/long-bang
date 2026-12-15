@@ -204,7 +204,7 @@ function App({ state }: { state: AppState }) {
       <header className="flex items-center justify-between">
         <div className="flex items-center gap-2">
           <span className="grid size-9 place-items-center rounded-xl bg-ink text-lg font-black text-lime">ล</span>
-          <span className="text-lg font-bold tracking-tight">ลองแบ่ง</span>
+          <span className="text-lg font-bold tracking-tight">ลองแบ่ง ahsbhabsdashdabd</span>
         </div>
         <div className="flex gap-1.5">
           <button
